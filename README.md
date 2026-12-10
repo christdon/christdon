@@ -1,35 +1,32 @@
-# 👋 Hi, I’m Mikko Atienza
+# Mikko Atienza
 
-🚀 AI Developer | Productivity Automator | Founder at [Quantum Leap AI](https://leapwithai.tech)
+**AI engineer building agentic systems.**
 
-I build AI agents that do the boring stuff—so you can do the brilliant stuff.  
-From LLM automations to internal tools, my work turns chaotic workflows into clean, efficient systems.
+I build multi-agent setups, LLM tool use and MCP, and the evals and guardrails around a run.
 
----
+Full-stack apps are part of that work: TypeScript, Next.js, Python, Vercel, and Supabase.
 
-## 🧠 What I Do
+## What I build
 
-- 🤖 **AI-Powered Agents** – GPT, Claude & Mistral integrations for autonomous workflows  
-- 🔄 **Automation & Productivity Tools** – Email routers, lead qualifiers, meeting summarizers  
-- 🛠 **Full-Stack Prototyping** – Python, LangChain, Flask, Streamlit, Airtable, and beyond
+- Multi-agent setups
+- LLM tool use and MCP
+- Evals and guardrails
+- Full-stack apps
 
----
+## Featured
 
-## 🧪 Projects You Might Like
+- **[agent-harness-starter](https://github.com/christdon/agent-harness-starter)** — A small, pluggable Python framework for running coding agents safely: ticket intake, spec, shell or LLM runner, quality gates, retry with feedback, human approval, and a JSONL audit log. MIT.
+- **[feedback-theme-engine-demo](https://github.com/christdon/feedback-theme-engine-demo)** — Starter framework that turns customer call transcripts into a living board of product themes. Rule or LLM extraction, TF-IDF or embeddings clustering, and a SQLite lifecycle where resolved themes reopen when new evidence arrives. Sample transcripts are synthetic. MIT.
+- **[agent-run-auditor](https://github.com/christdon/agent-run-auditor)** — Evidence-based auditor for a coding agent's run log. Rules cover claims checked against commands that ran, risky commands, secrets, and edit scope. Findings are text, Markdown, JSON, or SARIF, for use as a CI gate. MIT.
 
-- 🔁 **InboxOps** – AI-powered email classifier + reply bot  
-- 🧭 **MeetingMind** – Summarizer & action extractor for Zoom calls  
-- 🏢 **PropMatch AI** – Lead qualifier for property managers  
-- 🧑‍💼 **Personal Branding Agent** – Content repurposing & publishing assistant for executives
+## Stack
 
-> 👉 Check out my pinned repos below or DM me to collaborate.
+TypeScript · Next.js · Python · Vercel · Supabase · MCP
 
----
+## Links
 
-## 📫 Connect With Me
+[Portfolio](https://ciel.codes) · [LinkedIn](https://www.linkedin.com/in/mikkoatienza)
 
-- 🌐 [Website](https://leapwithai.tech)  
-- 💼 [LinkedIn](https://www.linkedin.com/in/mikkoatienza)  
-- 📬 Email: christdonmikko.atienza@gmail.com  
+Bezalwright is my company.
 
-Let’s build something that *actually* works.
+BS Computer Science (honours). Based in the Philippines.
